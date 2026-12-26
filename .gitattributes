@@ -1,0 +1,5 @@
+# datasets/generate.mjs emits LF. Tests compare these files byte for byte.
+/datasets/manifest.json text eol=lf
+/datasets/*/train.jsonl text eol=lf
+/datasets/*/train.csv text eol=lf
+/datasets/*/README.md text eol=lf
