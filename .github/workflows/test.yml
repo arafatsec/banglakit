@@ -12,6 +12,9 @@ jobs:
       matrix:
         node: [18, 20, 22]
     steps:
+      - name: Exercise CRLF checkouts on one matrix leg
+        if: matrix.node == 18
+        run: git config --global core.autocrlf true
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
